@@ -10,10 +10,6 @@ import ItemsGrid from "../grid/ItemsGrid";
     src: string;
     alt?: string;
   }
-  interface ItemPayload {
-  id: string;
-  qnt: number;
-}
 
   interface ItemsSelectorProps {
   user: User;

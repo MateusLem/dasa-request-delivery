@@ -96,7 +96,7 @@ function ItemSelectorPage() {
     }
 
     const itemData: ItemData[] = payload.map((element) => {
-      const found = items.find((i, idx) => idx === element.id);
+      const found = items[element.id];
       return {
         id: element.id,
         qnt: element.qnt,
