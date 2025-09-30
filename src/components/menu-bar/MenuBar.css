@@ -1,0 +1,63 @@
+.menuBar {
+    background-color: rgb(200, 215, 238);
+    width: 100%;
+    margin-top: 4rem;
+    max-height: 80px; 
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    align-items: stretch; 
+    gap: 1rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+}
+
+.userCard {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: #dde1e8;
+    background-color: #000042;
+    padding: 0.5rem;
+    border-radius: 8px;
+    max-width: 20%;
+    text-align: center;
+}
+
+.confirmButton {
+    flex: 1;
+    display: flex;     
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 8px;
+    min-width: 100px;
+    text-align: center;
+    background-color: white;
+}
+
+
+
+.cancel {
+    background-color: red;
+}
+.cancel:hover{
+    background-color: rgb(212, 117, 117);
+}
+.cancel:active{
+    background-color: rgb(92, 11, 11);
+}
+
+.confirm {
+    background-color: green;
+}
+.confirm:hover{
+    background-color: rgb(110, 233, 110);
+}
+.confirm:active{
+    background-color: rgb(3, 51, 3);
+}

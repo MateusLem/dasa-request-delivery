@@ -1,0 +1,71 @@
+.itemsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5rem;
+  width: 90vw;
+  margin: 0 auto;
+  height: 70vh;
+  overflow-y: auto;
+}
+
+.itemsGrid > * {
+  box-sizing: border-box;
+}
+
+.itemsGrid::-webkit-scrollbar {
+  width: 0.4em;
+}
+
+.itemsGrid::-webkit-scrollbar-thumb {
+  background-color: darkgreen;
+  border-radius: 0.2em;
+}
+
+.itemsGrid::-webkit-scrollbar-track {
+  background: lightgreen;
+}
+
+.itemImage {
+  background-color: rgba(158, 162, 184, 0.445);
+}
+
+.itemImage img {
+  object-fit: cover;
+}
+
+.menuItemBar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(26, 77, 173);
+}
+
+.qtdButton span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.qtdButton:hover{
+    background-color: rgb(110, 233, 110);
+}
+
+.qtdButton:active{
+    background-color: rgb(3, 51, 3);
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+}
+
+
+.item {
+  width: 60%;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
