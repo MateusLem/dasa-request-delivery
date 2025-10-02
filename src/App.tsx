@@ -20,20 +20,20 @@ const items: Item[][] = [
     { src: "/needle.jpg", alt: "Needle" },
     { src: "/gloves.jpg", alt: "Gloves" },
     { src: "/gauze.jpg", alt: "Gauze" },
-    { src: "/mask.jpg", alt: "Mask" },
-    { src: "/needle.jpg", alt: "Needle" },
-    { src: "/gloves.jpg", alt: "Gloves" },
-    { src: "/gauze.jpg", alt: "Gauze" },
+    { src: "/cover-glass.jpg", alt: "Cover Glass" },
+    { src: "/vial.jpg", alt: "Vial" },
+    { src: "/test-tube.jpg", alt: "Test Tube" },
+    { src: "/termometer.jpg", alt: "Termometer" },
   ],
   [
     { src: "/blanket.jpg", alt: "Blanket" },
     { src: "/water.jpg", alt: "Water" },
     { src: "/stapler.jpg", alt: "Stapler" },
     { src: "/clips.jpg", alt: "Clips" },
-    { src: "/blanket.jpg", alt: "Blanket" },
-    { src: "/water.jpg", alt: "Water" },
-    { src: "/stapler.jpg", alt: "Stapler" },
-    { src: "/clips.jpg", alt: "Clips" },
+    { src: "/office-label.jpg", alt: "Office Label" },
+    { src: "/plastic-cup.jpg", alt: "Plastic Cup" },
+    { src: "/clipboard.jpg", alt: "Clipboard" },
+    { src: "/paper.jpg", alt: "Paper" },
   ]
 ];
 
@@ -50,7 +50,7 @@ interface SelectedItem {
 interface ItemData {
   id: number;
   qnt: number;
-  src: String;
+  src: string;
   alt: string;
 }
 
@@ -156,6 +156,7 @@ function SummaryPage() {
             <li key={item.id}>
               <img src={item.src?.toString()} alt={item.alt} />
               <span>{item.alt} — {item.qnt}x</span>
+              <input type='checkbox'></input>
             </li>
           ))}
         </ul>

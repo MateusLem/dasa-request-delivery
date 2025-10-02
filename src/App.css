@@ -51,6 +51,8 @@
   background-color: rgba(142, 145, 160, 0.363);
   padding: 0.5rem;
   border-radius: 10px;
+  justify-content:space-between;
+  padding:2rem
 }
 
 .summaryContainer img {
@@ -62,7 +64,6 @@
 
 .summaryContainer span {
   font-size: 25px;
-  margin-left: 6.5rem;
   font-weight: bold;
 }
 
@@ -90,4 +91,8 @@
 .returnBtn:active{
   color: #dde1e8;
   background-color: #000042;
+}
+
+.summaryContainer input{
+  transform: scale(1.5);
 }
